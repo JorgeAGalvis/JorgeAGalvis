@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Jorge
 
-<!--
-**JorgeAGalvis/JorgeAGalvis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an undergraduate at Columbia University studying Computer Science and Mathematics–Statistics.  
+I'm interested in how statistics, math, and computer science come together to solve real-world problems — especially in the context of quantitative finance.
 
-Here are some ideas to get you started:
+I've been exploring these ideas through internships, teaching assistant roles, and coursework.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Some coursework I've especially enjoyed includes:  
+Data-Driven Decision Modeling, AI, NLP, ML, Stochastic Processes, Statistical Inference, Linear Models, and Optimization
+
+Outside of class, I enjoy watching the FIFA World Cup (every four years), following baseball, running, and spending time with my family.
+
+---
+
+📍 Based in New York  
+🎓 Columbia University, Class of 2026  
+🔗 [LinkedIn](https://www.linkedin.com/in/jorge-galvisc/) • [GitHub](https://github.com/JorgeAGalvis)
