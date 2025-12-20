@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Jorge
 
 I'm an undergraduate at Columbia University studying Computer Science and Mathematics–Statistics.  
-I'm interested in how statistics, math, and computer science come together to solve real-world problems.
+I'm interested in how mathematics, statistics, and computer science come together to solve real-world problems.
 
 I've been exploring these ideas through internships, teaching assistant roles, and coursework.
 
