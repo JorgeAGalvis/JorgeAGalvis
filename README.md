@@ -6,7 +6,7 @@ I'm interested in how mathematics, statistics, and computer science come togethe
 I've been exploring these ideas through internships, teaching assistant roles, and coursework.
 
 Some coursework I've especially enjoyed includes:  
-Data-Driven Decision Modeling, AI, NLP, ML, Stochastic Processes, Statistical Inference, Linear Models, and Optimization
+Data-Driven Decision Modeling, AI, NLP, ML, Stochastic Processes, Statistical Inference, Linear Models, and Optimization.
 
 Outside of class, I enjoy watching the FIFA World Cup (every four years), following baseball, running, and spending time with my family.
 
